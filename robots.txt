@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://caixiugu3.github.io/waiwangpingt/sitemap.xml
